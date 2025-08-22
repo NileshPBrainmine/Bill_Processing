@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Proposal: AI-Powered Automation | Brainmine AI</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">Brainmine <strong>AI</strong></div>
+            <ul class="nav-links">
+                <li><a href="#overview">Overview</a></li>
+                <li><a href="#flow">Process</a></li>
+                <li><a href="#plan">Delivery Plan</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+                <li><a href="#about">About Us</a></li>
+            </ul>
+            <div class="hamburger">
+                <div class="line1"></div>
+                <div class="line2"></div>
+                <div class="line3"></div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>AI-Powered Bill Processing Automation</h1>
+                <p class="subtitle">A Proposal to Securely Automate Document Ingestion from OneDrive to Zoho Books</p>
+                <a href="#overview" class="cta-button">View Proposal Details</a>
+            </div>
+        </section>
+
+        <section id="about" class="content-section card">
+            <h2>About Brainmine AI</h2>
+            <p>At Brainmine AI, we help businesses unlock growth by simplifying complexity with intelligent automation. We specialize in building AI-powered solutions that save time, reduce costs, and improve customer experiences.</p>
+            <div class="expertise-grid">
+                <div class="expertise-item">
+                    <h4>AI & Automation</h4>
+                    <p>Chatbots, voice agents, workflow bots</p>
+                </div>
+                <div class="expertise-item">
+                    <h4>CRM/ERP Implementations</h4>
+                    <p>Frappe/ERPNext, custom modules</p>
+                </div>
+                <div class="expertise-item">
+                    <h4>Workflow Orchestration</h4>
+                    <p>Python, Java, Rust, APIs, integrations</p>
+                </div>
+                 <div class="expertise-item">
+                    <h4>SaaS Product Design</h4>
+                    <p>Design & deployment strategies</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="overview" class="content-section">
+            <h2>Project Overview & Goals</h2>
+            <p>We propose a secure, scalable automation that ingests documents from OneDrive, extracts and validates bill data, and creates draft Bills in Zoho Books. This includes an internal dashboard for monitoring and management, built with robust data protection.</p>
+            <div class="goals-container">
+                <div class="goal-card">
+                    <h3>🎯 Goals</h3>
+                    <ul>
+                        <li>Zero-touch ingestion from OneDrive.</li>
+                        <li>OCR & AI-assisted data validation.</li>
+                        <li>Multi-tenant routing to different Zoho Books orgs.</li>
+                        <li>Comprehensive Ops dashboard for monitoring & retries.</li>
+                        <li>Security by design: encryption, least privilege, and audit trails.</li>
+                    </ul>
+                </div>
+                <div class="goal-card">
+                    <h3>🚫 Non-Goals</h3>
+                    <ul>
+                        <li>Direct client-facing UI in initial MVP.</li>
+                        <li>Processing of non-bill document types.</li>
+                        <li>Real-time data synchronization back from Zoho.</li>
+                        <li>Full financial reconciliation features.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="flow" class="content-section card">
+            <h2>End-to-End Workflow</h2>
+            <div class="flow-steps">
+                <div class="step"><span>1</span><strong>Ingest:</strong> Secure webhook receives file change notification from OneDrive.</div>
+                <div class="step"><span>2</span><strong>Fetch & Classify:</strong> Worker downloads the file and identifies document type.</div>
+                <div class="step"><span>3</span><strong>OCR & Extract:</strong> Document Intelligence extracts all relevant fields into JSON.</div>
+                <div class="step"><span>4</span><strong>Normalize & Validate:</strong> System applies custom rules, checks totals, and detects duplicates.</div>
+                <div class="step"><span>5</span><strong>Decision Engine:</strong> Bills are passed, queued for human review (Soft Fail), or rejected (Hard Fail).</div>
+                <div class="step"><span>6</span><strong>Create & Log:</strong> A draft bill is created in Zoho Books via API and the entire process is logged.</div>
+            </div>
+        </section>
+
+        <section id="dashboard" class="content-section">
+            <div class="feature-split">
+                <div class="feature-item">
+                    <h3>📊 Ops & Review Dashboard</h3>
+                    <p>A central hub for your team to monitor the automation pipeline. Features include:</p>
+                    <ul>
+                        <li>Real-time KPIs: Success, fail, and latency metrics.</li>
+                        <li>Searchable run logs with detailed views.</li>
+                        <li>PDF previews with highlighted extracted data.</li>
+                        <li>Actions: Re-run, edit, and re-post failed jobs.</li>
+                    </ul>
+                </div>
+                <div class="feature-item">
+                     <h3>🔒 Security & Compliance</h3>
+                    <p>Security is built-in, not an afterthought. We implement controls to protect your data:</p>
+                    <ul>
+                        <li><strong>Identity & Access:</strong> Azure AD, RBAC, and MFA.</li>
+                        <li><strong>Data Protection:</strong> End-to-end AES-256 encryption.</li>
+                        <li><strong>Secure Networking:</strong> Private Endpoints and VNet integration.</li>
+                        <li><strong>Immutable Audits:</strong> Full audit logs with cryptographic hash chains.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+
+        <section id="plan" class="content-section">
+             <h2>Phased Delivery Plan</h2>
+             <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>Phase 0: Proof of Concept</h3>
+                        <p><strong>(Week 1)</strong> Prove end-to-end feasibility with 1 client and 1 vendor, creating draft bills in a Zoho sandbox.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>Phase 1: MVP</h3>
+                        <p><strong>(Weeks 2-3)</strong> Deploy a secure, multi-tenant pipeline with deterministic validations and basic operational logging.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>Phase 2: Dashboard & Ops</h3>
+                        <p><strong>(Weeks 5-6)</strong> Build the full operator dashboard with human-in-the-loop review queues and enhanced monitoring.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>Phase 3: Enhancements & AI</h3>
+                        <p><strong>(Ongoing)</strong> Introduce an AI validator for advanced checks, PO matching, and extended analytics.</p>
+                    </div>
+                </div>
+             </div>
+        </section>
+
+        <section id="pricing" class="content-section card">
+            <h2>Phased Delivery & Pricing</h2>
+            <p>Our pricing is transparent and tied to the phased delivery plan, ensuring you see value at every stage. The following is an estimated investment structure.</p>
+            <div class="pricing-table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Phase</th>
+                            <th>Description</th>
+                            <th>Timeline</th>
+                            <th>Estimated Price</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Phase 0: POC</td>
+                            <td>Core functionality validation</td>
+                            <td>1 Week</td>
+                            <td>$X,XXX</td>
+                        </tr>
+                        <tr>
+                            <td>Phase 1: MVP</td>
+                            <td>Secure multi-tenant pipeline</td>
+                            <td>2 Weeks</td>
+                            <td>$XX,XXX</td>
+                        </tr>
+                        <tr>
+                            <td>Phase 2: Dashboard</td>
+                            <td>Full operator UI &amp; monitoring</td>
+                            <td>2 Weeks</td>
+                            <td>$XX,XXX</td>
+                        </tr>
+                         <tr>
+                            <td>Phase 3: AI & Enhancements</td>
+                            <td>Ongoing feature development</td>
+                            <td>Monthly Retainer</td>
+                            <td>Contact Us</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Brainmine AI. Let's Build the Future, Together.</p>
+        <p>Ready to get started? <a href="mailto:contact@brainmine.ai">Contact Us</a></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
